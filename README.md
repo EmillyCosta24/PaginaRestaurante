@@ -22,4 +22,7 @@ O objetivo deste trabalho é praticar a criação de páginas web utilizando HTM
 
 ---
 
-Desenvolvido por Emilly33136926.
+Desenvolvido por Emilly
+
+Curso de Programador de Sistemas- Senac / Transforme-se Serasa Experian
+

@@ -1,0 +1,64 @@
+/* Fundo da página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background-image: url('imagens/home.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color:#000000;
+}
+
+/* Container do cardápio */
+#cardapio {
+    background-color:rgba(255, 255, 255, 0.95);
+    max-width: 800px;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo da tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 18px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #1d1c1c;
+}
+
+/* Todos os cabeçalhos */
+th {
+    background: #8a6565;
+    color: white;
+    font-size: 22px;
+    text-align: center;
+    text-transform: uppercase; /* transforma em maiúsculas */
+    letter-spacing: 1px;
+    padding: 18px;
+}
+
+
+/* Preços */
+td:last-child {
+    text-align: right;
+    font-weight: bold;
+    color: #8f0505;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    #cardapio {
+        padding: 20px;
+    }
+
+    table, th, td {
+        font-size: 16px;
+    }
+}

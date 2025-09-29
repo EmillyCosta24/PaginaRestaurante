@@ -1,0 +1,70 @@
+/* style.css */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('imagens/home.png');
+    /* Caminho da sua imagem */
+    background-size: cover;
+    /* Faz a imagem cobrir toda a tela */
+    background-position: center;
+    /* Centraliza a imagem */
+    background-repeat: no-repeat;
+    /* Evita repetição da imagem */
+    height: 100vh;
+    /* Garante que a altura ocupe toda a tela */
+
+}
+
+#opcoes-navegacao {
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fundo semi-transparente */
+    padding: 30px;
+}
+
+#opcoes-navegacao a {
+    color: black;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#conteudo-principal {
+    padding: 50px;
+}
+
+button {
+
+    background-size: center;
+    padding: 10px 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Botão posicionado na parte inferior da tela */
+#button {
+    position: absolute;
+    bottom: 200px;
+    /* Ajuste a distância do fundo aqui */
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+#botao-verCardapio {
+    background-color: #fff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+}
+
+#botao-verCardapio:hover {
+    background-color: beige;
+}
+
